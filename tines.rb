@@ -5,23 +5,23 @@
 class Tines < Formula
   desc "Safe, redundant backups from your terminal, fanning one source out to many targets"
   homepage "https://github.com/chriha/tines"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   depends_on "rclone"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/chriha/tines/releases/download/v1.0.0/tines_1.0.0_darwin_amd64.tar.gz"
-      sha256 "4be01e6e595af9eda6068fa3533a33cd8064eff93eda68f745770f5e136e786f"
+      url "https://github.com/chriha/tines/releases/download/v1.1.0/tines_1.1.0_darwin_amd64.tar.gz"
+      sha256 "2104fe1db73b22c971f8653cb8a69a9dbb4b04cb7e297a067fefd0c91f726aa2"
 
       define_method(:install) do
         bin.install "tines"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/chriha/tines/releases/download/v1.0.0/tines_1.0.0_darwin_arm64.tar.gz"
-      sha256 "e381d94652b86e0ee3db7ac5485fb2066bb7c94c4cd61109aa88b75030b777cf"
+      url "https://github.com/chriha/tines/releases/download/v1.1.0/tines_1.1.0_darwin_arm64.tar.gz"
+      sha256 "34f1f224888f424d309bdd726353f65a1dbcfde1b9d5b594d0b2e29b5009cebd"
 
       define_method(:install) do
         bin.install "tines"
@@ -31,15 +31,15 @@ class Tines < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chriha/tines/releases/download/v1.0.0/tines_1.0.0_linux_amd64.tar.gz"
-      sha256 "cfdae38851f22dbe40586ec203e6e95bf703ff9247872bc3fed398f398fd7fa7"
+      url "https://github.com/chriha/tines/releases/download/v1.1.0/tines_1.1.0_linux_amd64.tar.gz"
+      sha256 "2e85e7ccc15b5ef4d5d485dc3515a234e627060af41cb82e0703ac7ec07041d4"
       define_method(:install) do
         bin.install "tines"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/chriha/tines/releases/download/v1.0.0/tines_1.0.0_linux_arm64.tar.gz"
-      sha256 "6f8edd6a517dec72973d266321ad062a70fe189f59989d14e12eddd41933ac42"
+      url "https://github.com/chriha/tines/releases/download/v1.1.0/tines_1.1.0_linux_arm64.tar.gz"
+      sha256 "4e3c6f499d4dc46a749c0c9a66268cffe1b15a3fb6234e800af8cf65d3903893"
       define_method(:install) do
         bin.install "tines"
       end
